@@ -1,35 +1,22 @@
-# Hi, I'm Khushi Patel 👋
+## Hi, I'm Khushi
 
-**Data Analyst** · SQL · Python · Power BI · Databricks · Snowflake
-M.S. Computer Science, Stevens Institute of Technology (GPA 4.0) · Jersey City, NJ
+I'm a data analyst at Accenture. I turn messy data into numbers people can trust, mostly with SQL, Python, PySpark and Power BI.
 
-I turn messy data into clean, trusted datasets and dashboards that people use to make decisions.
-3+ years across Accenture, Arihant AI and Webinnovax: cutting pipeline run time by 35%, automating
-data validation (50% less manual work), and building Power BI reporting for business teams.
+I started my career as an analyst in Ahmedabad, India, moved to the US in 2024 for my master's in Computer Science at Stevens Institute of Technology, and graduated in May 2026 with a 4.0.
 
----
+**Portfolio:** [khushu-cs.github.io](https://khushu-cs.github.io), with my story, my projects and demos you can try in the browser.
 
-### 🔎 Projects
+### Projects
 
-- 💳 **[Credit Card Default Risk Analytics](https://github.com/khushu-cs/credit-card-default-risk-analytics)** *(real data)*: cleaned and analysed 30,000 real credit card customers to find who defaults and why, built a behaviour-based risk score (AUC ≈ 0.76) and an interactive dashboard with a risk-cutoff simulator · **[Live dashboard](https://khushu-cs.github.io/credit-card-default-risk-analytics/)** · *SQL, Python, scikit-learn, Plotly, Power BI*
-- 📓 [ML Projects](https://github.com/khushu-cs/ml-projects): bank customer churn, credit card fraud detection and insurance premium prediction · *Python, scikit-learn*
-- 🚧 **Enterprise Data Analytics & Reporting Platform**: batch + streaming pipeline with data-quality checks, feeding a BI dashboard *(coming soon)*
-- 🚧 **AI-Powered Analytics Assistant**: ask business questions in plain English over SQL data and documents *(coming soon)*
+- **[US banking analytics platform](https://github.com/khushu-cs/enterprise-data-analytics-platform)**: PySpark batch and streaming pipeline over every FDIC-insured bank and 422,061 CFPB complaints, with 28 data quality checks, a star schema, a Power BI model and a [live dashboard](https://us-banking-analytics.streamlit.app).
+- **[Credit card default risk](https://github.com/khushu-cs/credit-card-default-risk-analytics)**: SQL analysis of 30,000 real cardholders, early warning signals and a scorecard model (AUC 0.75 on unseen customers), with an [interactive dashboard](https://khushu-cs.github.io/credit-card-default-risk-analytics/).
+- **[Bank complaint intelligence](https://github.com/khushu-cs/Rag-Knowledge-Distillation-Platform)**: four million CFPB complaints turned into a cited search tool, plus a routing model 18 times smaller than its teacher with the same accuracy. [Live app](https://bank-complaint-intelligence.streamlit.app).
+- **[Machine learning notebooks](https://github.com/khushu-cs/ml-projects)**: customer churn, card fraud detection and insurance pricing.
 
----
+### What I work with
 
-### 🛠️ Tools I use
+SQL, Python, pandas, PySpark, Spark SQL, Power BI, Excel, DuckDB, AWS, Databricks, Snowflake, BigQuery, scikit-learn
 
-**Analysis:** Python (Pandas, NumPy), SQL, Excel, statistics, EDA  
-**BI & Reporting:** Power BI, dashboards, KPI tracking  
-**Data platforms:** Databricks, Snowflake, BigQuery, AWS, PySpark  
-**AI tools:** LangChain, AWS Bedrock, ChatGPT, Claude, Copilot
+### Contact
 
-**Certification:** AWS Bedrock
-
----
-
-### 📫 Reach me
-
-[LinkedIn](https://www.linkedin.com/in/khushi-patel-458190285) · khushipatel8777@gmail.com  
-Open to **Data Analyst** roles in the NYC / NJ area.
+[LinkedIn](https://www.linkedin.com/in/khushi-patel-458190285) | [Email](mailto:khushipatel8777@gmail.com) | [Resume](https://khushu-cs.github.io/resume.pdf)
